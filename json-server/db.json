@@ -1,0 +1,14 @@
+{
+  "users": [
+    { "id": 1, "name": "Ahmed Khan", "email": "ahmed@gmail.com","age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg" },
+    { "id": 2, "name": "Ali Raza", "email": "ali@gmail.com","age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg" },
+    { "id": 3, "name": "Hassan Ali", "email": "hassan@gmail.com" ,"age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg"},
+    { "id": 4, "name": "Usman Tariq", "email": "usman@gmail.com","age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg" },
+    { "id": 5, "name": "Bilal Ahmed", "email": "bilal@gmail.com","age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg" },
+    { "id": 6, "name": "Ayesha Noor", "email": "ayesha@gmail.com","age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg" },
+    { "id": 7, "name": "Sara Khan", "email": "sara@gmail.com","age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg" },
+    { "id": 8, "name": "Hamza Sheikh", "email": "hamza@gmail.com","age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg" },
+    { "id": 9, "name": "Zain Malik", "email": "zain@gmail.com" ,"age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg"},
+    { "id": 10, "name": "Fatima Iqbal", "email": "fatima@gmail.com","age":24,"image":"https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/6422b7266abaab001eafc0c1.jpg" }
+  ]
+}

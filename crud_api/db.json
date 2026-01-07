@@ -1,0 +1,60 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "name": "ahmed",
+      "email": "ahmed@gmail.com",
+      "age": 24,
+      "contact": 9233445567821
+    },
+    {
+      "id": "2",
+      "name": "ali",
+      "email": "ali@gmail.com",
+      "age": 21,
+      "contact": 92321667891
+    },
+    {
+      "id": "3",
+      "name": "sufyan",
+      "email": "sufyam@gmail.com",
+      "age": 20,
+      "contact": 92335478120
+    },
+    {
+      "id": "4",
+      "name": "umer",
+      "email": "umer@gmail.com",
+      "age": 23,
+      "contact": 92341567890
+    },
+    {
+      "id": "5",
+      "name": "Muhammad Ahmed",
+      "email": "muhammedahmed22262@gmail.com",
+      "age": "17",
+      "contact": "334778041"
+    },
+    {
+      "id": "6",
+      "name": "Muhammad Ahmed",
+      "email": "muhammedahmed22262@gmail.com",
+      "age": "22",
+      "contact": "03282620204"
+    },
+    {
+      "id": "7",
+      "name": "Ali Asghar",
+      "email": "muhammedahmed22262@gmail.com",
+      "age": "22",
+      "contact": "03282620204"
+    },
+    {
+      "id": "8",
+      "name": "Ali Asghar",
+      "email": "muhammedahmed22262@gmail.com",
+      "age": "22",
+      "contact": "03282620204"
+    }
+  ]
+}
